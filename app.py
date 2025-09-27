@@ -1,1 +1,1 @@
-
+print("this my first class")
